@@ -36,16 +36,16 @@
     "@savvagent/sdk": "workspace:*"
   },
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
-    "@vue/test-utils": "2.4.6",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vue/test-utils": "2.6.0",
     "eslint": "^8.57.0",
     "happy-dom": "21.0.4",
     "tsup": "^9.0.0",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8",
-    "vitest": "5.1.0",
-    "vue": "^3.5.45"
+    "vite": "^8.4.1",
+    "vitest": "5.1.2",
+    "vue": "^3.5.47"
   },
   "keywords": [
     "savvagent",
