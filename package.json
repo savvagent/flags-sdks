@@ -25,7 +25,7 @@
     "sync:types": "openapi-typescript ../savvagent-flags/docs/openapi.json -o packages/typescript/src/generated/api-types.ts"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
+    "@arethetypeswrong/cli": "0.18.6",
     "@changesets/cli": "^2.29.8",
     "openapi-typescript": "^7.10.1",
     "publint": "0.3.25"
